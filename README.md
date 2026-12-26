@@ -1,5 +1,7 @@
 # ATLAS 27 — Hammad's Engineering Decision Desk
 
+**[How the code works](CODE_GUIDE.md)** · Find the ranking formula, saved comparisons and backup format.
+
 A self-contained admissions research and decision workspace covering India and international undergraduate routes for Mohammad Hammad Faridi.
 
 ## What's inside
